@@ -1316,6 +1316,8 @@
   },
   "arxiv:2607.11976": {
     "id": "arxiv:2607.11976",
+    "last_reviewed_hash": "34e1d8849127104c8dc3abda10336af2cb932f0545d9efc0cf529e9d20654e60",
+    "last_selected_week": "2026-W48",
     "name": "LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention",
     "records": [
       "github:sgl-project/sglang:pr:46434@1cf899173369832d8cfcf7801a9d79b226b176722c6fdd565a5f1e776b69d5ac",
@@ -1824,6 +1826,7 @@
   },
   "arxiv:2609.33586": {
     "id": "arxiv:2609.33586",
+    "last_reviewed_hash": "9a92f731e4b4ebde1382c5797a3192ee469e9a99e589a34103f48a574849a897",
     "name": "Approximating Softmax in Pretrained LLMs: Model Sensitivity and Kernel Acceleration",
     "records": [
       "arxiv:2609.33586@9e75b47d4660265f1646c6bbfe16332b541ab4e488ba81c10cec282c30f20670"
@@ -2478,6 +2481,7 @@
   },
   "arxiv:2611.02846": {
     "id": "arxiv:2611.02846",
+    "last_reviewed_hash": "81692a8926f454a928b3422d50a9bb38d7ae44065187ceb1bd2b06e63b311d23",
     "name": "SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding",
     "records": [
       "hf:2611.02846@353dd512489396e7ab85ed2e2d20c6d242a9189ea48973ea2e0c236e1ffe4ef9"
@@ -2587,6 +2591,7 @@
   },
   "arxiv:2611.06425": {
     "id": "arxiv:2611.06425",
+    "last_reviewed_hash": "ac12aa1d2cb20eb488bc9be1794eae0537c755f9c0bc9034484f205865a427eb",
     "name": "D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding",
     "records": [
       "hf:2611.06425@4f680e55dec16f6e7a2abc9b9a41d4e853080fabf85cfc563042ccddabaeef1e"
@@ -2763,6 +2768,7 @@
   },
   "arxiv:2611.08307": {
     "id": "arxiv:2611.08307",
+    "last_reviewed_hash": "0fc2d9925f803d02e686268fee32e1d86497d96b45b3bdfad0c4102edcc5427a",
     "name": "Measured Coupling for Parallel Decoding in Diffusion Language Models",
     "records": [
       "arxiv:2611.08307@6bc05ea451360a340b33c5c8b7b3cfb4c2d25ad410a984aa458f2296f55dbdec"
@@ -2841,6 +2847,7 @@
   },
   "arxiv:2611.08638": {
     "id": "arxiv:2611.08638",
+    "last_reviewed_hash": "fea6660fda063273aaf12ec179312789351d64abded0c410799dd8e55cedb0fc",
     "name": "MORTIS: Compiler-Guided KV-Cache Management for LLM Agent Programs",
     "records": [
       "arxiv:2611.08638@a6294974008c72aaa66ae73674897f0af0ca719043cc2345d79094828c739231"
@@ -2940,6 +2947,7 @@
   },
   "arxiv:2611.09008": {
     "id": "arxiv:2611.09008",
+    "last_reviewed_hash": "933033525b54ca51777da56570a320e0b1a8960f8caa5c776daa4043861e1c27",
     "name": "ISER-MoE: Dynamic In-Switch Replication of Hot Experts for Load Balancing in Expert-Parallel",
     "records": [
       "arxiv:2611.09008@2d3ae8c9bfed8ec90a0b4d239af193b5b04c797e43eda773141092cacaa00e55"
@@ -3302,6 +3310,7 @@
   },
   "arxiv:2611.10634": {
     "id": "arxiv:2611.10634",
+    "last_reviewed_hash": "7dc7b6f331eb58af888287b81199a2a4b9531e321d47a3a0774f342a27974a2d",
     "name": "Coverage-Verified Sparse Attention: Closed-Loop Quality Control for Long-Context LLM Decoding",
     "records": [
       "arxiv:2611.10634@3c90be1aedd9bd887868b1b4e44aae635c7b6c424f55e01301b246ca0353f783"
@@ -3621,6 +3630,7 @@
   },
   "arxiv:2611.12464": {
     "id": "arxiv:2611.12464",
+    "last_reviewed_hash": "87ba7252ca3168513665ae4e471a13d5123d6bbe0a8a16d1e6ee3ead2db45cb8",
     "name": "Phrase-Level Speculative Decoding on a Frozen Target",
     "records": [
       "arxiv:2611.12464@d0a8491bf0f61ebf4e3956396efc6bc2814b48cd8cbc5d64af6b43b4c947aa0e"
@@ -4076,6 +4086,7 @@
   },
   "arxiv:2611.16219": {
     "id": "arxiv:2611.16219",
+    "last_reviewed_hash": "e7bbf2e29fd22a1a9e07ad2d0eaab17e5881e67414cf05f30e4af79d9cf7e467",
     "name": "GC-MoE on SM120: Overlapping Expert-Parallel Token Dispatch with Warp-Level FP8xFP4 Block-Scaled MMA on Consumer Blackwell",
     "records": [
       "arxiv:2611.16219@be890924de8e2d9200c660af0398c8dbd15007e5ef9dfe79fb3708baefb645a4"
@@ -4185,6 +4196,7 @@
   },
   "arxiv:2611.17857": {
     "id": "arxiv:2611.17857",
+    "last_reviewed_hash": "879bda38ad2de588ca0b3d792d1266cfe1d522171cd195efc70d807a16e82e5f",
     "name": "Fuse-All MoE Inference Kernel with Load Balancing on TPUs",
     "records": [
       "arxiv:2611.17857@61c63d0fdda12140d4da61dd45a84bf70d8ad4ffa08b889608ded18fc39d10c1"
@@ -4226,6 +4238,7 @@
   },
   "arxiv:2611.18459": {
     "id": "arxiv:2611.18459",
+    "last_reviewed_hash": "6d875fdfc7745ea2bcb14ff662989bde48bbf597b3c0711e91b3f533850aa8a9",
     "name": "Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated KV under Prefill-Decode Disaggregation",
     "records": [
       "arxiv:2611.18459@cb8cb840a5166e56c6e762fd9d0dd5fe84e376fcf9d552ed5c67b6cfb539e8a1"
@@ -4543,6 +4556,7 @@
   },
   "arxiv:2611.20289": {
     "id": "arxiv:2611.20289",
+    "last_reviewed_hash": "71324a4f8c3a23227f1720e39f70ad55b65fd0c5887545ec16099152bbd72fda",
     "name": "Benchmarking LLM Inference on Desktop-Scale NVIDIA Grace Blackwell Clusters",
     "records": [
       "arxiv:2611.20289@b974790b8537f3b8151b01ddf704fe675ee099af7b18e4f72113039fd1b4ead0"
@@ -6109,6 +6123,7 @@
   },
   "arxiv:2611.28349": {
     "id": "arxiv:2611.28349",
+    "last_reviewed_hash": "aeef95bdec3c0969236ea4833855a61f6957bb4b43862cd4918439d5d3b7af47",
     "name": "Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs",
     "records": [
       "arxiv:2611.28349@2a34eb8ed65f30b3b3f252929d4edea408dca3d73dda19ce21cec174049ad31d",
@@ -6391,6 +6406,7 @@
   },
   "arxiv:2611.29663": {
     "id": "arxiv:2611.29663",
+    "last_reviewed_hash": "af96cc96deeb1ad4b2f53ba55f8d350314ab82925db0381807ee20a484b7285a",
     "name": "Exact on Paper: Which LLM Serving Shortcuts Flip Graded Answers, Measured Against the Noise of Reordering the Same Requests",
     "records": [
       "arxiv:2611.29663@204b43e8303604a0858199676ddb30dd2c3ba559baa87c709ce8d584a6cae071"
@@ -6533,6 +6549,7 @@
   },
   "arxiv:2611.30455": {
     "id": "arxiv:2611.30455",
+    "last_reviewed_hash": "c1b5e7e3cf320d747101fffe9caa0ef2af09b0d91b7f13c241c475890de6d4b9",
     "name": "CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware Verification Scheduling for Edge-Cloud Inference",
     "records": [
       "arxiv:2611.30455@f4ce4dac05bbae4eca91056aba76a41fd8b1337c9784670d90fe9740a9b31737"
@@ -6692,6 +6709,8 @@
   },
   "arxiv:2611.31112": {
     "id": "arxiv:2611.31112",
+    "last_reviewed_hash": "836edaf2269e5740ce655861ef74d999b9f0b0cad75a10bba3f96555e2200694",
+    "last_selected_week": "2026-W48",
     "name": "Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative Decoding",
     "records": [
       "arxiv:2611.31112@024cab11bb4249a4a5dfac11eedf264016a5f60a014dd6350039fadf70497fcf"
@@ -6972,6 +6991,7 @@
   },
   "arxiv:2611.33111": {
     "id": "arxiv:2611.33111",
+    "last_reviewed_hash": "a06515d3ec97d46d30e6849a97882bfa09c7cecc15a0179a6388a26555bad700",
     "name": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
     "records": [
       "arxiv:2611.33111@de76c8bfe545c90d6b25fd758f075e8c30c21ecc5a6b65bcfe357b016f2ddd3c"
@@ -12742,6 +12762,7 @@
   },
   "github:sgl-project/sglang:issue:42473": {
     "id": "github:sgl-project/sglang:issue:42473",
+    "last_reviewed_hash": "381185e70d94ae9c0f6de3e6fff942939fead3b3619d9c29b1f43a834fc5b604",
     "name": "Development Roadmap (2026 Q4)",
     "records": [
       "github:sgl-project/sglang:issue:42473@d9a302666d5d8d19c14be239154816c5731c70feed6b18dc74a742952531b5e6",
@@ -19700,6 +19721,7 @@
   },
   "github:sgl-project/sglang:issue:52523": {
     "id": "github:sgl-project/sglang:issue:52523",
+    "last_reviewed_hash": "4fde25f0a461e090e1f48bd7b63486190d5a6aaee719c8cec6cf782ca08a4097",
     "name": "[NPU] [Roadmap] Optimization of GLM-5.2 (DSA / sparse-MLA) inference on Ascend NPU",
     "records": [
       "github:sgl-project/sglang:issue:52523@791326f4249b6a6f5fe4d1aa71ce2d2ce9b4fd92c0d3812d7d181c2eb8223f5f"
@@ -47274,7 +47296,8 @@
   },
   "github:sgl-project/sglang:pr:46784": {
     "id": "github:sgl-project/sglang:pr:46784",
-    "last_reviewed_hash": "cc203ac7a3b85567146116f68bf223f76962b94fc0879e875ad7e239ec496762",
+    "last_reviewed_hash": "09fe00b4571d43d3de1c35c6dc360a4c6bb96cc75893185265b1702e31df8e2a",
+    "last_selected_week": "2026-W48",
     "name": "[Perf] speculative: Fill the DSA MTP draft's prefill KV cache without attention for all but the last token",
     "records": [
       "github:sgl-project/sglang:pr:46784@dc346c9b0f66abb37b8efb731a9a7d489f9e6c642c2892530e7eaa7a291896e1",
@@ -105846,6 +105869,7 @@
   },
   "github:sgl-project/sglang:pr:53103": {
     "id": "github:sgl-project/sglang:pr:53103",
+    "last_reviewed_hash": "261808772c1011cb211027c3148dfbe5ca0904756cbf9ed24dffdd955af8dd8d",
     "name": "[Perf] qwen4_exp: Optimize Qwen3.8-Flash-Next prefill and TTFT (HC fusion, PLE, GDN, QSA, chat frontend)",
     "records": [
       "github:sgl-project/sglang:pr:53103@198163a11ff8ef2d70b85a667be922619ea49c94f6a355983e78fef9f138dc4c",
@@ -114854,6 +114878,8 @@
   },
   "github:vllm-project/vllm-ascend:issue:19120": {
     "id": "github:vllm-project/vllm-ascend:issue:19120",
+    "last_reviewed_hash": "123f4b95639894dc9f98befe1c5e7ec5a7ba7df57ff259fe0e8180911f5def0f",
+    "last_selected_week": "2026-W48",
     "name": "[RFC]: Track vLLM speculative decoding issues and fixes",
     "records": [
       "github:vllm-project/vllm-ascend:issue:19120@92f05a39cf0e3ac2ca9747ecc311bf882ba6e89d4a4fcc99625d1fcc75ef4e31",
@@ -133455,6 +133481,7 @@
   },
   "github:vllm-project/vllm-ascend:pr:20949": {
     "id": "github:vllm-project/vllm-ascend:pr:20949",
+    "last_reviewed_hash": "4cb47e1b6c5166d14462217ce9bfdf2ee033c32560bce1c2549bf8ac2f4f335d",
     "name": "[Feature][KV Pool] Enable Qwen4Exp prefill offload with model reuse rules",
     "records": [
       "github:vllm-project/vllm-ascend:pr:20949@20a1b53b032aee43073731ae09973acbe8fab11cecc74933fe93811195ac8e94",
@@ -156850,6 +156877,7 @@
   },
   "github:vllm-project/vllm-ascend:pr:23539": {
     "id": "github:vllm-project/vllm-ascend:pr:23539",
+    "last_reviewed_hash": "011f40f83f8f345cb9728c96cbcd7e9bd6cf71f26df7775947aea29524960b1f",
     "name": "[Feature][Perf][HiSparse] On-demand TopK row gather and heterogeneous prefill pipeline",
     "records": [
       "github:vllm-project/vllm-ascend:pr:23539@260a98e19717f0f8745f7d95dac01208de76c8f17a3f213e4482f56034a5a431"
@@ -157868,6 +157896,8 @@
   },
   "github:vllm-project/vllm-ascend:pr:23689": {
     "id": "github:vllm-project/vllm-ascend:pr:23689",
+    "last_reviewed_hash": "13a5221ed21b968fcbc5aeb03e792a25e3063764fd4097f9533e067b99fa9cdd",
+    "last_selected_week": "2026-W48",
     "name": "[Performance][HiSparse] Replay A5 cold-page Decode in FULL ACLGraph",
     "records": [
       "github:vllm-project/vllm-ascend:pr:23689@7b5cc61d8aeee4200bdaf8635d741b80107cb45d1227d08b91e38c428e6103ff",
@@ -164917,6 +164947,7 @@
   },
   "github:vllm-project/vllm:issue:51454": {
     "id": "github:vllm-project/vllm:issue:51454",
+    "last_reviewed_hash": "b64c0d31a303fb97c51cb73bfabc1ab95a59a0330f9daea1d965573bff77f890",
     "name": "[Performance] DP8 vs TP8 for single-KV-head MLA: 7.7x KV, 3.4x faster 1M TTFT at c=8 (DeepSeek-V4-Flash-0731, 8x B200, vLLM v0.25.0)",
     "records": [
       "github:vllm-project/vllm:issue:51454@c7d66e31ddad916f884b60d001ff18a28212ec392dee3acb93fd5853814e235f",
@@ -201952,6 +201983,7 @@
   },
   "github:vllm-project/vllm:pr:60689": {
     "id": "github:vllm-project/vllm:pr:60689",
+    "last_reviewed_hash": "8dcc0a920437361b999540dd32723a1772c3d055ccdd0cc9a743f2548bff530d",
     "name": "[Perf][Gemma4] Fuse MTP speculative decoding layers and sparse gather-GEMV LM head",
     "records": [
       "github:vllm-project/vllm:pr:60689@e3b80e0d7d41f49e3901836d6cd1bd8c0660f0a6af122e8e911847895887b4dc",
@@ -263806,6 +263838,7 @@
   },
   "github:vllm-project/vllm:pr:69125": {
     "id": "github:vllm-project/vllm:pr:69125",
+    "last_reviewed_hash": "1d78914eb970cdc62a2e8fc65ce89a7affc11479c89755fd3ca2ca239fe38684",
     "name": "[Perf][Attention] Enable ShardQ for Hopper native sparse FA3",
     "records": [
       "github:vllm-project/vllm:pr:69125@1f8e7301cb24c2f202f6589a2592cf38c38f56d5532dc9727f05e90cc8be8fbe",
@@ -269479,6 +269512,7 @@
   },
   "github:vllm-project/vllm:pr:69734": {
     "id": "github:vllm-project/vllm:pr:69734",
+    "last_reviewed_hash": "724819fc4bedaee4154f9dba1e839e256a27f06ec2b7c7f5f6d3e9aa7375b5f3",
     "name": "[ROCm][Perf][MiniMax-M3.1] Mono decode over the NVFP4 K/V and index caches",
     "records": [
       "github:vllm-project/vllm:pr:69734@7cf2449bfb3628accc6aed26757ce266e494b7a1cba8f73629fc8a3705a233ce"
