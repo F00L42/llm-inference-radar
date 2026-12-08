@@ -1,83 +1,83 @@
 {
   "arxiv": {
     "counts": {
-      "duplicates": 30,
+      "duplicates": 24,
       "failed": 0,
-      "in_window": 64,
-      "new": 30,
-      "passed": 60,
-      "read": 69
+      "in_window": 99,
+      "new": 68,
+      "passed": 92,
+      "read": 104
     },
-    "cursor": "2026-12-07T09:19:44.324016Z",
+    "cursor": "2026-12-08T11:27:34.921511Z",
     "error": null,
     "failures": 0,
-    "last_attempt": "2026-12-07T09:19:44.324016Z",
-    "last_success": "2026-12-07T09:19:44.324016Z",
-    "window_start": "2026-12-03T08:21:15.351360Z"
+    "last_attempt": "2026-12-08T11:27:34.921511Z",
+    "last_success": "2026-12-08T11:27:34.921511Z",
+    "window_start": "2026-12-04T09:19:44.324016Z"
   },
   "github/sgl-project/sglang": {
     "counts": {
-      "duplicates": 915,
+      "duplicates": 815,
       "failed": 0,
-      "in_window": 2670,
-      "new": 499,
-      "passed": 1414,
-      "read": 2741
+      "in_window": 2724,
+      "new": 663,
+      "passed": 1478,
+      "read": 2797
     },
-    "cursor": "2026-12-07T09:19:44.324016Z",
+    "cursor": "2026-12-08T11:27:34.921511Z",
     "error": null,
     "failures": 0,
-    "last_attempt": "2026-12-07T09:19:44.324016Z",
-    "last_success": "2026-12-07T09:19:44.324016Z",
-    "window_start": "2026-12-03T08:21:15.351360Z"
+    "last_attempt": "2026-12-08T11:27:34.921511Z",
+    "last_success": "2026-12-08T11:27:34.921511Z",
+    "window_start": "2026-12-04T09:19:44.324016Z"
   },
   "github/vllm-project/vllm": {
     "counts": {
-      "duplicates": 1361,
+      "duplicates": 1141,
       "failed": 0,
-      "in_window": 2955,
-      "new": 322,
-      "passed": 1683,
-      "read": 3065
+      "in_window": 3224,
+      "new": 677,
+      "passed": 1818,
+      "read": 3335
     },
-    "cursor": "2026-12-07T09:19:44.324016Z",
+    "cursor": "2026-12-08T11:27:34.921511Z",
     "error": null,
     "failures": 0,
-    "last_attempt": "2026-12-07T09:19:44.324016Z",
-    "last_success": "2026-12-07T09:19:44.324016Z",
-    "window_start": "2026-12-03T08:21:15.351360Z"
+    "last_attempt": "2026-12-08T11:27:34.921511Z",
+    "last_success": "2026-12-08T11:27:34.921511Z",
+    "window_start": "2026-12-04T09:19:44.324016Z"
   },
   "github/vllm-project/vllm-ascend": {
     "counts": {
-      "duplicates": 357,
+      "duplicates": 294,
       "failed": 0,
-      "in_window": 1080,
-      "new": 227,
-      "passed": 584,
-      "read": 1139
+      "in_window": 1922,
+      "new": 580,
+      "passed": 874,
+      "read": 1985
     },
-    "cursor": "2026-12-07T09:19:44.324016Z",
+    "cursor": "2026-12-08T11:27:34.921511Z",
     "error": null,
     "failures": 0,
-    "last_attempt": "2026-12-07T09:19:44.324016Z",
-    "last_success": "2026-12-07T09:19:44.324016Z",
-    "window_start": "2026-12-03T08:21:15.351360Z"
+    "last_attempt": "2026-12-08T11:27:34.921511Z",
+    "last_success": "2026-12-08T11:27:34.921511Z",
+    "window_start": "2026-12-04T09:19:44.324016Z"
   },
   "hf_daily": {
     "counts": {
-      "duplicates": 11,
+      "duplicates": 9,
       "failed": 0,
-      "in_window": 130,
-      "new": 2,
-      "passed": 13,
-      "read": 130
+      "in_window": 149,
+      "new": 8,
+      "passed": 17,
+      "read": 149
     },
-    "cursor": "2026-12-07T09:19:44.324016Z",
+    "cursor": "2026-12-08T11:27:34.921511Z",
     "error": null,
     "failures": 0,
-    "last_attempt": "2026-12-07T09:19:44.324016Z",
-    "last_success": "2026-12-07T09:19:44.324016Z",
-    "window_start": "2026-12-03T08:21:15.351360Z"
+    "last_attempt": "2026-12-08T11:27:34.921511Z",
+    "last_success": "2026-12-08T11:27:34.921511Z",
+    "window_start": "2026-12-04T09:19:44.324016Z"
   },
   "manual": {
     "counts": {
@@ -89,7 +89,7 @@
       "read": 0
     },
     "error": null,
-    "last_attempt": "2026-12-07T09:19:44.324016Z",
-    "window_start": "2026-12-07T09:19:44.324016Z"
+    "last_attempt": "2026-12-08T11:27:34.921511Z",
+    "window_start": "2026-12-08T11:27:34.921511Z"
   }
 }
