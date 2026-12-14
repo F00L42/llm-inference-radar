@@ -705,6 +705,8 @@
   },
   "arxiv:2602.14209": {
     "id": "arxiv:2602.14209",
+    "last_reviewed_hash": "a9c242d128d3b3e8973ef5efa36b84b07c3dbfe2beec0d7d6f861b9d9c31fa90",
+    "last_selected_week": "2026-W50",
     "name": "MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM",
     "records": [
       "arxiv:2602.14209@13cf48d4c7a51f4dac33477632ea7e03abe1980a7b7104fdc6ac107eba5023e7"
@@ -3442,6 +3444,7 @@
   },
   "arxiv:2610.34103": {
     "id": "arxiv:2610.34103",
+    "last_reviewed_hash": "ae223d0276621002004d3d375defc92496bfb17b70c9c2e6f895f2b26ec16fe8",
     "name": "T2D: Target-to-Draft Model Pruning & Adaptation for Efficient Speculative Decoding",
     "records": [
       "arxiv:2610.34103@b25e96c17fa8df8092a79a72b4a19c297cc3f93dcc0a309c017fbc1952321612"
@@ -9112,6 +9115,8 @@
   },
   "arxiv:2611.37561": {
     "id": "arxiv:2611.37561",
+    "last_reviewed_hash": "2f1956bde194299feec06aa8d36987c1c7efad47bef25175fa3143eee39b44dd",
+    "last_selected_week": "2026-W50",
     "name": "DMTP: A Better First Token for Block Drafting via MTP",
     "records": [
       "arxiv:2611.37561@63f406e5d9509db316dbe27ea91010df6d0f4f783458b9f19552c0e4c530385c",
@@ -9224,6 +9229,7 @@
   },
   "arxiv:2611.38571": {
     "id": "arxiv:2611.38571",
+    "last_reviewed_hash": "9e99b3406b070b7fe39fc6787425fb18e99faa207a8ddad28a411da4d5dd48cb",
     "name": "SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD",
     "records": [
       "arxiv:2611.38571@b04ddcff702832f9192df4136e81d05938167e8e5321a7b59ba773d503a7e9fb"
@@ -9258,6 +9264,7 @@
   },
   "arxiv:2611.38629": {
     "id": "arxiv:2611.38629",
+    "last_reviewed_hash": "49f7432882c905c0cff9e6df53a11d25969697b29061b3289928e0293117e9e4",
     "name": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
     "records": [
       "arxiv:2611.38629@4166eb313f57bc8d3f3a66cea6b309fbb5f58a82b1ea895e7e1eb297871d37bc",
@@ -10109,6 +10116,7 @@
   },
   "arxiv:2612.01605": {
     "id": "arxiv:2612.01605",
+    "last_reviewed_hash": "38522e90861d48a845ce259fd520649fe9eeee484819af4f526e48c28ea6efe0",
     "name": "Prompt-Based Speculative Decoding for Grammatical Error Correction",
     "records": [
       "arxiv:2612.01605@5f28b3b685a0b71f785b5fd0cdaa593a3a751a2ae350bb73314cb4faaffec144"
@@ -10218,6 +10226,7 @@
   },
   "arxiv:2612.01823": {
     "id": "arxiv:2612.01823",
+    "last_reviewed_hash": "216f4c83b39bc2d2a2dbb14912e52d98793768e1d5b39807aa7bdbed69299a1f",
     "name": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
     "records": [
       "arxiv:2612.01823@a58358aa88835df99961a2bdb8cfef6611e9431d80d7aa21752d0be9f74cc3a0"
@@ -10976,6 +10985,7 @@
   },
   "arxiv:2612.05370": {
     "id": "arxiv:2612.05370",
+    "last_reviewed_hash": "1d75e84e707f909e373262b6419eef4bf33c13b4dcbc4cb13f28fb0924a885aa",
     "name": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
     "records": [
       "arxiv:2612.05370@e96ba942df758284de0e660784fb312371ae4950224e76cf3865851cbebc8929"
@@ -11017,6 +11027,7 @@
   },
   "arxiv:2612.05572": {
     "id": "arxiv:2612.05572",
+    "last_reviewed_hash": "8c35041db0cfd27833115889596d795dd87b6278bcdcfe128bacb2c6cc173936",
     "name": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
     "records": [
       "arxiv:2612.05572@8f4ea752279eed190b2466dc5f9ae0ac25cf3373c1d868ebc604d31dd07452f1"
@@ -11418,6 +11429,7 @@
   },
   "arxiv:2612.07395": {
     "id": "arxiv:2612.07395",
+    "last_reviewed_hash": "8c244f38360a6689efbb885e9a8dc6a552ac95db2e608d7bfd1d39b7f1c8dcb7",
     "name": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
     "records": [
       "arxiv:2612.07395@121e0732adb8d81816139cbbc61e5e1e57b6d172b0d14517ff7849d22e92d8b7",
@@ -11565,6 +11577,7 @@
   },
   "arxiv:2612.08309": {
     "id": "arxiv:2612.08309",
+    "last_reviewed_hash": "734a27445ea7e6a286b7ac308bb824ed7a0df38ebc827f57c149933502fbc30a",
     "name": "Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models",
     "records": [
       "arxiv:2612.08309@f2b1bae4fce0ec5e3cf154095d0c6bf0503ff6ed92ddf95443f594f6b1e0f57a"
@@ -12227,6 +12240,7 @@
   },
   "arxiv:2612.11533": {
     "id": "arxiv:2612.11533",
+    "last_reviewed_hash": "3a219945adfeeac0b4b8095acb9d69cae0340f4f466df8a3cd09ece94cfadd92",
     "name": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
     "records": [
       "arxiv:2612.11533@9827d6ea9eb1b1ba4bdba87951b16cf8e32cb1708e8ad059f83e2762c0952e3a",
@@ -12574,6 +12588,7 @@
   },
   "arxiv:2612.13607": {
     "id": "arxiv:2612.13607",
+    "last_reviewed_hash": "16f4286415e71babde6eec732e3a2d7900e5d6cf70cf054182c2efed8ec58fd7",
     "name": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
     "records": [
       "arxiv:2612.13607@438f3b498b19776d53f2d4ac4c29223b9b887f177b77f21b7f6f9c17f2480b47"
@@ -12610,6 +12625,7 @@
   },
   "arxiv:2612.13790": {
     "id": "arxiv:2612.13790",
+    "last_reviewed_hash": "331bae595fd116bf919549379a3780e1b5d2d7199f43fac62b78efc0bfcb5336",
     "name": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
     "records": [
       "arxiv:2612.13790@52c6ceec917d7791f2637270dc1e4c55dafe6b91a0e21425fa59c3e79cd39bee"
@@ -13055,6 +13071,7 @@
   },
   "arxiv:2612.15197": {
     "id": "arxiv:2612.15197",
+    "last_reviewed_hash": "e1bf6251b7e7d34e1aa0370a1ef0cb2929547ca9db3f0672b9316ab8fb943487",
     "name": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
     "records": [
       "arxiv:2612.15197@2f13f1696502d367a8222b39dda6949c0ce6e537fc6f73b329f46551221ba954"
@@ -13168,6 +13185,7 @@
   },
   "arxiv:2612.15798": {
     "id": "arxiv:2612.15798",
+    "last_reviewed_hash": "807fd84814196fc078bb79707befee895c2c6aed8ce99c7852ee4a2a4c964e89",
     "name": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
     "records": [
       "arxiv:2612.15798@58431db536362b1bf1c3176f590a1824f533c4be91bed1de58b061fbab5c88a0"
@@ -13401,6 +13419,8 @@
   },
   "arxiv:2612.16478": {
     "id": "arxiv:2612.16478",
+    "last_reviewed_hash": "4d7425912cd8befbfe9be3a61bbf5efae973dadb388586e5173124e45ac001b9",
+    "last_selected_week": "2026-W50",
     "name": "Outlier-Preserved Quantization for Speculative Decoding",
     "records": [
       "arxiv:2612.16478@df137df778e0e9712ca97a69998fccb4d95dc602bfc636b953514a476d22d0ca"
@@ -13430,6 +13450,7 @@
   },
   "arxiv:2612.16914": {
     "id": "arxiv:2612.16914",
+    "last_reviewed_hash": "bc44340b67eff2f0d942e760e2eac73f9fc4771d33aaa00ec2f9d7a0659a862b",
     "name": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
     "records": [
       "arxiv:2612.16914@1b663d49cd0553a34c50c9e84a015c183461d57b9e7a5bde373c738eb7ee944b"
@@ -144243,6 +144264,7 @@
   },
   "github:sgl-project/sglang:pr:55102": {
     "id": "github:sgl-project/sglang:pr:55102",
+    "last_reviewed_hash": "6b3409c1dca09b013bb7a07b2445f1745a2cdeb69a735b7003b6c1a0c0138ed2",
     "name": "[Fix] disaggregation: Fix EAGLE bigram hashing, zero-copy slicing, and batched offload in DecodeKVCacheOffloadManager",
     "records": [
       "github:sgl-project/sglang:pr:55102@68940bb008293f761e38743a2672071bbcac4a7fe81ec1add4e9065b7127bdcf",
@@ -150287,6 +150309,7 @@
   },
   "github:sgl-project/sglang:pr:55713": {
     "id": "github:sgl-project/sglang:pr:55713",
+    "last_reviewed_hash": "e80e640e49330c412c2eaa490f53701183fefbec0ac36a30904af5f37874f975",
     "name": "[Perf] [SM120] distributed: Run CustomAllReduceV2 push algorithms over PCIe P2P",
     "records": [
       "github:sgl-project/sglang:pr:55713@e2071ce3f117282d31d066351c04635cb14a78eaabde1dc8337a834e2cad786f",
@@ -157861,6 +157884,7 @@
   },
   "github:sgl-project/sglang:pr:56558": {
     "id": "github:sgl-project/sglang:pr:56558",
+    "last_reviewed_hash": "82e62573f1113c1de70ad392b67443af03cb5f91c5932a4ed3f8c11cfb76dd2e",
     "name": "[Perf] [AMD] hyperconnection: Run the Qwen4-Exp HC mix and prefill combine on gfx950 Gluon kernels",
     "records": [
       "github:sgl-project/sglang:pr:56558@23af97e857edf7dcacd29d80c03ffb619507b074f4e0cf2a24d0ed4737146845",
@@ -159777,6 +159801,7 @@
   },
   "github:sgl-project/sglang:pr:56725": {
     "id": "github:sgl-project/sglang:pr:56725",
+    "last_reviewed_hash": "4deac7f765ab71e9e96ed3043839f51d0a70634ce8270a21a7b84d8a600d703b",
     "name": "[SM103] Add hybrid attn_tp+EP MNNVL Lamport collectives and MLA communication fusions",
     "records": [
       "github:sgl-project/sglang:pr:56725@ae3aab0e81778147d29b0ea4c1b4b9cb026827082964652f99783ce77b3e406b"
@@ -202443,6 +202468,7 @@
   },
   "github:vllm-project/vllm-ascend:pr:21014": {
     "id": "github:vllm-project/vllm-ascend:pr:21014",
+    "last_reviewed_hash": "2d7c268322fa4b3a04581379927743eb880ddf72cd7157f885dee06cf1b4bddd",
     "name": "[Feature][Model] Add Mistral Large 4 support on Ascend",
     "records": [
       "github:vllm-project/vllm-ascend:pr:21014@dad7158e4b9da3ffcc2c2abca5b975538f6b865a2bdf738063ba02a1e7b3a712",
@@ -213924,6 +213950,7 @@
   },
   "github:vllm-project/vllm-ascend:pr:22227": {
     "id": "github:vllm-project/vllm-ascend:pr:22227",
+    "last_reviewed_hash": "9502c1da97ae34eb84d026eb28d5857a07046a847ed19bcc2b1b766ba52cef23",
     "name": "[Performance][GLM][v0.30.0rc2] Bucket Triton KPool contexts during decode",
     "records": [
       "github:vllm-project/vllm-ascend:pr:22227@f3cfb76317d794f810e84fa21a318f264618027535b6322c46bf63371e3fc035",
@@ -224124,6 +224151,8 @@
   },
   "github:vllm-project/vllm-ascend:pr:23324": {
     "id": "github:vllm-project/vllm-ascend:pr:23324",
+    "last_reviewed_hash": "ff85c79050b75bba72a488c3a380f1a9ff18bf0c6cccdb753c80683f469dd2b8",
+    "last_selected_week": "2026-W50",
     "name": "[Feature][Spec Decode] Add Tree Speculative Decoding on Ascend",
     "records": [
       "github:vllm-project/vllm-ascend:pr:23324@2b81bee14d0bb0aac21af31f2d6899b566447eccc5033c5d9355ae3b61106b7c",
@@ -232507,6 +232536,8 @@
   },
   "github:vllm-project/vllm-ascend:pr:24290": {
     "id": "github:vllm-project/vllm-ascend:pr:24290",
+    "last_reviewed_hash": "4a6a364e1a4cae3d0b40b5fbb7bdbca61482f75024f4509cdad0dd6d393a3380",
+    "last_selected_week": "2026-W50",
     "name": "[Feature][MoE] Run CANN MegaMoe on Ascend A2/A3 decode steps only",
     "records": [
       "github:vllm-project/vllm-ascend:pr:24290@61ed609fa03fe33a53b3a6b7b312c8781293933ab20a607983799d84d3aa1704",
@@ -378398,7 +378429,7 @@
   },
   "github:vllm-project/vllm:pr:69125": {
     "id": "github:vllm-project/vllm:pr:69125",
-    "last_reviewed_hash": "1d78914eb970cdc62a2e8fc65ce89a7affc11479c89755fd3ca2ca239fe38684",
+    "last_reviewed_hash": "f37ece1ccfe11181d765874939f61321295774fc51b9ba7c34216f4fecbc762b",
     "name": "[Perf][Attention] Enable ShardQ for Hopper native sparse FA3",
     "records": [
       "github:vllm-project/vllm:pr:69125@1f8e7301cb24c2f202f6589a2592cf38c38f56d5532dc9727f05e90cc8be8fbe",
@@ -384443,7 +384474,7 @@
   },
   "github:vllm-project/vllm:pr:69734": {
     "id": "github:vllm-project/vllm:pr:69734",
-    "last_reviewed_hash": "724819fc4bedaee4154f9dba1e839e256a27f06ec2b7c7f5f6d3e9aa7375b5f3",
+    "last_reviewed_hash": "de05c508d6b34afc8b54e02f9bbe67bff4ee4235289895d1f00bf0b1683c10c7",
     "name": "[ROCm][Perf][MiniMax-M3.1] Mono decode over the NVFP4 K/V and index caches",
     "records": [
       "github:vllm-project/vllm:pr:69734@7cf2449bfb3628accc6aed26757ce266e494b7a1cba8f73629fc8a3705a233ce",
@@ -393913,6 +393944,7 @@
   },
   "github:vllm-project/vllm:pr:70750": {
     "id": "github:vllm-project/vllm:pr:70750",
+    "last_reviewed_hash": "4f2a4453401a19d98e64551996950feb2cdd72bd2896b5983c895b142a84480c",
     "name": "[Perf][Qwen4Exp] Fuse small-M HC up-projection and gate mix in CuTe-DSL",
     "records": [
       "github:vllm-project/vllm:pr:70750@fae93eac844aaa06e7c660e4a718cf16bf79ffea9700a0f6d7c70db367275a9c",
@@ -409178,6 +409210,7 @@
   },
   "github:vllm-project/vllm:pr:72480": {
     "id": "github:vllm-project/vllm:pr:72480",
+    "last_reviewed_hash": "979d9aaba618668ee613f238d780145524c00d37558d147d000b5089fa9b3278",
     "name": "[ROCm] Option to keep the MTP draft's DSA indexer cache at FP8",
     "records": [
       "github:vllm-project/vllm:pr:72480@9edd27bafa67acab89a35297e1c78077b56e0b0a7158c0fa3249f5b86d81a544",
