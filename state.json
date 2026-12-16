@@ -1,70 +1,6 @@
 {
   "arxiv": {
     "counts": {
-      "duplicates": 16,
-      "failed": 0,
-      "in_window": 94,
-      "new": 65,
-      "passed": 81,
-      "read": 99
-    },
-    "cursor": "2026-12-15T19:54:47.678239Z",
-    "error": null,
-    "failures": 0,
-    "last_attempt": "2026-12-15T19:54:47.678239Z",
-    "last_success": "2026-12-15T19:54:47.678239Z",
-    "window_start": "2026-12-11T15:10:32.820520Z"
-  },
-  "github/sgl-project/sglang": {
-    "counts": {
-      "duplicates": 920,
-      "failed": 0,
-      "in_window": 3186,
-      "new": 768,
-      "passed": 1688,
-      "read": 3252
-    },
-    "cursor": "2026-12-15T19:54:47.678239Z",
-    "error": null,
-    "failures": 0,
-    "last_attempt": "2026-12-15T19:54:47.678239Z",
-    "last_success": "2026-12-15T19:54:47.678239Z",
-    "window_start": "2026-12-11T15:10:32.820520Z"
-  },
-  "github/vllm-project/vllm": {
-    "counts": {
-      "duplicates": 1254,
-      "failed": 0,
-      "in_window": 3448,
-      "new": 677,
-      "passed": 1931,
-      "read": 3559
-    },
-    "cursor": "2026-12-15T19:54:47.678239Z",
-    "error": null,
-    "failures": 0,
-    "last_attempt": "2026-12-15T19:54:47.678239Z",
-    "last_success": "2026-12-15T19:54:47.678239Z",
-    "window_start": "2026-12-11T15:10:32.820520Z"
-  },
-  "github/vllm-project/vllm-ascend": {
-    "counts": {
-      "duplicates": 317,
-      "failed": 0,
-      "in_window": 1575,
-      "new": 511,
-      "passed": 828,
-      "read": 1625
-    },
-    "cursor": "2026-12-15T19:54:47.678239Z",
-    "error": null,
-    "failures": 0,
-    "last_attempt": "2026-12-15T19:54:47.678239Z",
-    "last_success": "2026-12-15T19:54:47.678239Z",
-    "window_start": "2026-12-11T15:10:32.820520Z"
-  },
-  "hf_daily": {
-    "counts": {
       "duplicates": 0,
       "failed": 1,
       "in_window": 0,
@@ -72,11 +8,75 @@
       "passed": 0,
       "read": 0
     },
-    "cursor": "2026-12-14T15:10:32.820520Z",
-    "error": "HTTP 400",
+    "cursor": "2026-12-15T19:54:47.678239Z",
+    "error": "HTTP 429",
     "failures": 1,
-    "last_attempt": "2026-12-15T19:54:47.678239Z",
-    "last_success": "2026-12-14T15:10:32.820520Z",
+    "last_attempt": "2026-12-16T11:58:29.665891Z",
+    "last_success": "2026-12-15T19:54:47.678239Z",
+    "window_start": "2026-12-12T19:54:47.678239Z"
+  },
+  "github/sgl-project/sglang": {
+    "counts": {
+      "duplicates": 1106,
+      "failed": 0,
+      "in_window": 3309,
+      "new": 617,
+      "passed": 1723,
+      "read": 3381
+    },
+    "cursor": "2026-12-16T11:58:29.665891Z",
+    "error": null,
+    "failures": 0,
+    "last_attempt": "2026-12-16T11:58:29.665891Z",
+    "last_success": "2026-12-16T11:58:29.665891Z",
+    "window_start": "2026-12-12T19:54:47.678239Z"
+  },
+  "github/vllm-project/vllm": {
+    "counts": {
+      "duplicates": 1451,
+      "failed": 0,
+      "in_window": 3329,
+      "new": 416,
+      "passed": 1867,
+      "read": 3440
+    },
+    "cursor": "2026-12-16T11:58:29.665891Z",
+    "error": null,
+    "failures": 0,
+    "last_attempt": "2026-12-16T11:58:29.665891Z",
+    "last_success": "2026-12-16T11:58:29.665891Z",
+    "window_start": "2026-12-12T19:54:47.678239Z"
+  },
+  "github/vllm-project/vllm-ascend": {
+    "counts": {
+      "duplicates": 589,
+      "failed": 0,
+      "in_window": 1730,
+      "new": 292,
+      "passed": 881,
+      "read": 1787
+    },
+    "cursor": "2026-12-16T11:58:29.665891Z",
+    "error": null,
+    "failures": 0,
+    "last_attempt": "2026-12-16T11:58:29.665891Z",
+    "last_success": "2026-12-16T11:58:29.665891Z",
+    "window_start": "2026-12-12T19:54:47.678239Z"
+  },
+  "hf_daily": {
+    "counts": {
+      "duplicates": 8,
+      "failed": 0,
+      "in_window": 175,
+      "new": 9,
+      "passed": 17,
+      "read": 175
+    },
+    "cursor": "2026-12-16T11:58:29.665891Z",
+    "error": null,
+    "failures": 0,
+    "last_attempt": "2026-12-16T11:58:29.665891Z",
+    "last_success": "2026-12-16T11:58:29.665891Z",
     "window_start": "2026-12-11T15:10:32.820520Z"
   },
   "manual": {
@@ -89,7 +89,7 @@
       "read": 0
     },
     "error": null,
-    "last_attempt": "2026-12-15T19:54:47.678239Z",
-    "window_start": "2026-12-15T19:54:47.678239Z"
+    "last_attempt": "2026-12-16T11:58:29.665891Z",
+    "window_start": "2026-12-16T11:58:29.665891Z"
   }
 }
