@@ -1121,6 +1121,7 @@
   },
   "arxiv:2604.26779": {
     "id": "arxiv:2604.26779",
+    "last_reviewed_hash": "1d165fb504657603b2f512930f5337414010a746be37ddbd7f3a015004889f47",
     "name": "Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding",
     "records": [
       "arxiv:2604.26779@f15bb89f39a1a4852e4d8ae05ca1b11f0f03a74f606959276c67519f0ca6d3f1"
@@ -1470,6 +1471,7 @@
   },
   "arxiv:2605.17757": {
     "id": "arxiv:2605.17757",
+    "last_reviewed_hash": "b69db057d20b140536208004ddee61c7c8a6151852e95acc93c83b2410b9dffb",
     "name": "OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization",
     "records": [
       "arxiv:2605.17757@7606dd1ff4b2253ac616ae0abeaa02bd3575f242371c534107548077bcac5f88",
@@ -4103,6 +4105,7 @@
   },
   "arxiv:2611.01022": {
     "id": "arxiv:2611.01022",
+    "last_reviewed_hash": "7054c226f61e88fe42c1a89054c0ebe65530359319cdb3e47c21124813ead5eb",
     "name": "Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention",
     "records": [
       "arxiv:2611.01022@fcd6454170767a9bef41a1ef8d5513b27f48701fd124d93144fc840a13510251"
@@ -8049,7 +8052,8 @@
   },
   "arxiv:2611.28349": {
     "id": "arxiv:2611.28349",
-    "last_reviewed_hash": "aeef95bdec3c0969236ea4833855a61f6957bb4b43862cd4918439d5d3b7af47",
+    "last_reviewed_hash": "6a9dd19b2c66fbe8f45da8f8d1c56f9feb2d8f3c2674556adf9c41c551d0b84a",
+    "last_selected_week": "2026-W51",
     "name": "Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs",
     "records": [
       "arxiv:2611.28349@2a34eb8ed65f30b3b3f252929d4edea408dca3d73dda19ce21cec174049ad31d",
@@ -8847,6 +8851,7 @@
   },
   "arxiv:2611.32545": {
     "id": "arxiv:2611.32545",
+    "last_reviewed_hash": "f1b697149b9afd5ef57aee6973f3add180cdd3a626a3c679c264fb45b8240a81",
     "name": "RePrism: An Efficient LLM Serving System Exploiting Request Dependencies and Reuse Opportunities to Guide Scheduling and Caching",
     "records": [
       "arxiv:2611.32545@0c812e4bdc042072b63c9faa69b6e62bf7573277188fc46538eef68ebdfe8814"
@@ -11396,6 +11401,7 @@
   },
   "arxiv:2612.04793": {
     "id": "arxiv:2612.04793",
+    "last_reviewed_hash": "bb04df8c9bb1752acecee656b9c958fa68f5b9b88909add359080270ef3eb78b",
     "name": "A Discrete-Event Simulation Framework for High-Bandwidth Flash",
     "records": [
       "arxiv:2612.04793@6938de18c264d6bb3b22fd73010b2b2d17bf21200cbf69eed4a64380846086ec",
@@ -11509,6 +11515,7 @@
   },
   "arxiv:2612.05048": {
     "id": "arxiv:2612.05048",
+    "last_reviewed_hash": "9809533a2bff39ad51c3a736b6365452960e97efd454d40b9116f03ff21fb7bb",
     "name": "Native Draft Architectures for Speculative Decoding in the Coding Era",
     "records": [
       "arxiv:2612.05048@e5ac46e61ddf04e51469078f3a80cfce1d7244b172fda215966a978b6e56f6ac",
@@ -12712,6 +12719,7 @@
   },
   "arxiv:2612.10463": {
     "id": "arxiv:2612.10463",
+    "last_reviewed_hash": "edd4f34d9e1a8ec2ef44b19e9fd5d1f6c77b0dcd8b1f3f08d2942f21be07e1d9",
     "name": "Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models",
     "records": [
       "arxiv:2612.10463@4de0213a95762cd102c8dd0cdb91d166526b7d0f6f333845ea3b6c23154abb16"
@@ -13276,6 +13284,7 @@
   },
   "arxiv:2612.13771": {
     "id": "arxiv:2612.13771",
+    "last_reviewed_hash": "3e989be66f3ff53a4bf4b8080056ead5b10fe040da3dfb45e1292e0b452c3a83",
     "name": "Async Attention",
     "records": [
       "hf:2612.13771@36d44704d7825b1715be2ff54ab50d766810f102d22daa3af926c65dd2341f0e"
@@ -13734,7 +13743,7 @@
   },
   "arxiv:2612.15197": {
     "id": "arxiv:2612.15197",
-    "last_reviewed_hash": "e1bf6251b7e7d34e1aa0370a1ef0cb2929547ca9db3f0672b9316ab8fb943487",
+    "last_reviewed_hash": "0e10d0922bb09dfdb1a5840c4508dd76b101b2d0ee661f4922095aa1a3afec18",
     "name": "UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
     "records": [
       "arxiv:2612.15197@2f13f1696502d367a8222b39dda6949c0ce6e537fc6f73b329f46551221ba954",
@@ -14041,6 +14050,7 @@
   },
   "arxiv:2612.16414": {
     "id": "arxiv:2612.16414",
+    "last_reviewed_hash": "663ba7d5e09c804dedf38bbae2199ea222ecf28c39c6c92ffcdb820bae5b134b",
     "name": "FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping",
     "records": [
       "arxiv:2612.16414@4b364138badee4c5f53652288c33df4f8c50d05d57e4f0bd0c9015d3566b563f"
@@ -14218,6 +14228,7 @@
   },
   "arxiv:2612.17562": {
     "id": "arxiv:2612.17562",
+    "last_reviewed_hash": "039c99040ae576cb3eb23d62f9bb174af5dcd25cc01de27bd6c6acafcd61b83f",
     "name": "Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement",
     "records": [
       "arxiv:2612.17562@74d3af425925bb240147155f372828fcd658c1013b654199e4204e9da2a5b0d8"
@@ -14326,6 +14337,7 @@
   },
   "arxiv:2612.18073": {
     "id": "arxiv:2612.18073",
+    "last_reviewed_hash": "b7f6aea15eaa1bc1d15fed0288076736070193924c6b3201c7964a63d0f7e75f",
     "name": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
     "records": [
       "arxiv:2612.18073@34cbe10613a4e6d327f0ac1822265bacd4bdeb6e540016de0a31acc7e43cf1e0"
@@ -14639,6 +14651,7 @@
   },
   "arxiv:2612.19852": {
     "id": "arxiv:2612.19852",
+    "last_reviewed_hash": "c82fd2309e3e5d8c1c54c0d3e03a9e7034a829f83dcd3a59bad775943bb88cff",
     "name": "DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention",
     "records": [
       "arxiv:2612.19852@df466be0a26a321cb74924d79af3129b579a9aab61efecbbb4598e2f63693e9f"
@@ -15061,6 +15074,7 @@
   },
   "arxiv:2612.22271": {
     "id": "arxiv:2612.22271",
+    "last_reviewed_hash": "f049ee00170bffe8ba2c417a2e9ab16821a3985d398d4799b57574c36f830d8f",
     "name": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
     "records": [
       "arxiv:2612.22271@983055de74dc4404d3e2ecfabf34503380e3478e0c582eccd089521d3facde69"
@@ -15536,6 +15550,7 @@
   },
   "arxiv:2612.25912": {
     "id": "arxiv:2612.25912",
+    "last_reviewed_hash": "4d34a95647dbb3dcc4bea6e061fef5d81ea3b343515796c7d144cecce459eff8",
     "name": "RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution",
     "records": [
       "arxiv:2612.25912@8ea08e6cb50757daff7ca5dad32eccdc5039c57d66b84b27befda7e2d1fa5e22"
@@ -15599,6 +15614,7 @@
   },
   "arxiv:2612.26034": {
     "id": "arxiv:2612.26034",
+    "last_reviewed_hash": "e0d9b37391affd15ed45f7c8bed15729524a4f0dad19533202b23a92cecebc6d",
     "name": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
     "records": [
       "arxiv:2612.26034@d9952ac5021771122c696c92379e42b8bbaceb03702833b65f22c49efea890f8"
@@ -15895,6 +15911,7 @@
   },
   "arxiv:2612.27657": {
     "id": "arxiv:2612.27657",
+    "last_reviewed_hash": "ff4dda9350ee1a74a2ed2e2f21bb04797132e6f34089d879f4d0f436f11ab4dc",
     "name": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
     "records": [
       "arxiv:2612.27657@ef6836db46d16f6869fcd1038f8dad54b3ac332c950d04a056f3ccb92ec2e70d"
@@ -166734,6 +166751,7 @@
   },
   "github:sgl-project/sglang:pr:56383": {
     "id": "github:sgl-project/sglang:pr:56383",
+    "last_reviewed_hash": "785354960d1b5861486763737cda2ff60cd5529ce7f76c0f98dbad5b7dc2e81c",
     "name": "[Perf] qwen4: Replay the breakable prefill CUDA graph for multimodal target batches",
     "records": [
       "github:sgl-project/sglang:pr:56383@e1947d069e450b51b3c19b41376cd8167051d4d8abdcd4243c80c3d9cd92e977",
@@ -187676,6 +187694,8 @@
   },
   "github:sgl-project/sglang:pr:58718": {
     "id": "github:sgl-project/sglang:pr:58718",
+    "last_reviewed_hash": "117bcad96b9c016ce8031a73d8028f5fe577e5e2f44e1da0e00de21ffbe283a3",
+    "last_selected_week": "2026-W51",
     "name": "[Perf] [NVIDIA] DeepSeek-V4.1: Reuse FP8 index K across SM90 decode layers",
     "records": [
       "github:sgl-project/sglang:pr:58718@4ec358e36460a28512a30c576fcb38446a9881bbbb610ada0b5b33d620b8ffc0",
@@ -193309,6 +193329,8 @@
   },
   "github:sgl-project/sglang:pr:59474": {
     "id": "github:sgl-project/sglang:pr:59474",
+    "last_reviewed_hash": "b46d459632f62219e23ba42bab6c1e5c6b15298b52b1f8361f71f18a1d1b3d5d",
+    "last_selected_week": "2026-W51",
     "name": "[Perf] [NVIDIA] dsv41: Add optional target dense MXFP4 on Rubin",
     "records": [
       "github:sgl-project/sglang:pr:59474@4dba684e82d65a73aae2eeed9fe25ed3e4de62eb4a5328601653197b24e85dcc"
@@ -194820,6 +194842,7 @@
   },
   "github:sgl-project/sglang:pr:59656": {
     "id": "github:sgl-project/sglang:pr:59656",
+    "last_reviewed_hash": "b710a64a7d7c801f34b53b79c74bd62e171e301919d17e5f4f50b85a1308befc",
     "name": "[Feat] scheduler: Add opt-in Wave Prefill scheduling for time-division PD isolation",
     "records": [
       "github:sgl-project/sglang:pr:59656@036592dcd1badf8d8cf805f6b37df76d6f6bac1616867d89c6a66265c761f993"
@@ -212515,6 +212538,7 @@
   },
   "github:vllm-project/vllm-ascend:issue:26546": {
     "id": "github:vllm-project/vllm-ascend:issue:26546",
+    "last_reviewed_hash": "d4568129e31633edad675da9b5dffea69327678d88d0f3387db231fb1df510e2",
     "name": "[draft] vLLM Ascend Roadmap Q1 2027",
     "records": [
       "github:vllm-project/vllm-ascend:issue:26546@54555a5f8f7422b48be5f3acbd0e00dbfce314a69abfb0aba08062daca293754"
@@ -261603,6 +261627,8 @@
   },
   "github:vllm-project/vllm-ascend:pr:24049": {
     "id": "github:vllm-project/vllm-ascend:pr:24049",
+    "last_reviewed_hash": "3a416c3fd4a6136489c741346019607bd9af0ffa69358f2674f4606d46ee3b2f",
+    "last_selected_week": "2026-W51",
     "name": "[Performance][HiSparse][A5] Reuse TopK indices across layers in mixed prefill and MTP batches",
     "records": [
       "github:vllm-project/vllm-ascend:pr:24049@f809c8c3d09c35416406dcb081f3c26ad3855f9ce029a5c83dc219fa3ecc346f",
@@ -281388,6 +281414,7 @@
   },
   "github:vllm-project/vllm-ascend:pr:26440": {
     "id": "github:vllm-project/vllm-ascend:pr:26440",
+    "last_reviewed_hash": "fcce3fdde4940f41b6d6a3542005f90fa4ba63fae053f6021f90132a5398f000",
     "name": "[Performance][HY4 Flash] Reuse FP8 KV and batch dense and sparse prefill",
     "records": [
       "github:vllm-project/vllm-ascend:pr:26440@6b153d3623fa9190de5c62280badf0afb568e2ea81313c5b16e1c8ce570548fc",
@@ -284565,6 +284592,7 @@
   },
   "github:vllm-project/vllm-ascend:pr:26826": {
     "id": "github:vllm-project/vllm-ascend:pr:26826",
+    "last_reviewed_hash": "29103eac82493b74d6a928091de348381239eb415dc2126db551a6112f7ea355",
     "name": "[Performance][MoE] Select ALLGATHER for A3 prefill when EP <= top_k",
     "records": [
       "github:vllm-project/vllm-ascend:pr:26826@0c9624fc6b5c35a06077b9ddacf1d7cfdc6002ee0809101fe4cdd47e580b21cb"
@@ -457268,6 +457296,8 @@
   },
   "github:vllm-project/vllm:pr:72523": {
     "id": "github:vllm-project/vllm:pr:72523",
+    "last_reviewed_hash": "bc9b9a0c6c4305239a6826e3cada3f6a2d32472b53e2c0e5f52e0747eb2e41c7",
+    "last_selected_week": "2026-W51",
     "name": "[ROCm][Perf][GLM-5.3-Flash] Prune unused rows from the MTP draft layer",
     "records": [
       "github:vllm-project/vllm:pr:72523@5bb86a9cc1e2ab37ec35712822fa12f1a1edb57e63320d7626ed5b6382320c8e",
@@ -473282,6 +473312,7 @@
   },
   "github:vllm-project/vllm:pr:74390": {
     "id": "github:vllm-project/vllm:pr:74390",
+    "last_reviewed_hash": "d2fac9fc5327f035cd692b3688b333a85f6c5387bd4d673b6f4d1afbd8ca3a5f",
     "name": "[Feature][Attention] Add offline tuning and JSON configuration loading to unified attention",
     "records": [
       "github:vllm-project/vllm:pr:74390@0ba9bdb502b87333c1216336bbbb5947dcbee0cbe0c4b7a4c2686d91c080c3da",
@@ -478046,6 +478077,7 @@
   },
   "github:vllm-project/vllm:pr:74910": {
     "id": "github:vllm-project/vllm:pr:74910",
+    "last_reviewed_hash": "e79eb9eebb2f25d462c93d49aa18fb5246aa6fdb0ecd329f75a9aa0c3dfa0f9e",
     "name": "[ROCm][Perf] gfx942: use AITER's FlyDSL decode top-k on MI308X (80 CUs)",
     "records": [
       "github:vllm-project/vllm:pr:74910@52f8b44f5f9968ad7bb4a86c8511bc37c5c05580bee69fe091030c249962011d",
@@ -483770,6 +483802,7 @@
   },
   "github:vllm-project/vllm:pr:75556": {
     "id": "github:vllm-project/vllm:pr:75556",
+    "last_reviewed_hash": "938b0f39975a9390f0f41e79bfa7ad9cc9d6dc066c4cf9c72ff9a7bd35157dc6",
     "name": "[Perf][ROCm][Ergo] One all-reduce for the routed and shared expert partials on gfx950 without xGMI (MI350P)",
     "records": [
       "github:vllm-project/vllm:pr:75556@26d493bb8b7ee63cea2acc65e3991b585ee96d60cb62bb0dcfebda419b9ffa83",
